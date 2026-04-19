@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>כרטיסיות נאום - הישרדות על האי</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 350px;
+            min-height: 500px;
+            background: white;
+            border: 2px solid #0284c7;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            background-image: linear-gradient(to bottom, #f0f9ff 0%, white 20%);
+            page-break-inside: avoid;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px dashed #e2e8f0;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+
+        .header i {
+            font-size: 50px;
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-family: 'Varela Round', sans-serif;
+            color: #1e293b;
+        }
+
+        .speech-box {
+            flex-grow: 1;
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 10px;
+            border-right: 5px solid #fbbf24;
+            font-size: 18px;
+            line-height: 1.5;
+            color: #334155;
+            margin-bottom: 15px;
+        }
+
+        .speech-box strong {
+            color: #0284c7;
+            text-decoration: underline;
+        }
+
+        .bank {
+            background: #fffbeb;
+            border: 1px solid #fef3c7;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .bank h4 {
+            margin: 0 0 5px 0;
+            font-size: 14px;
+            color: #92400e;
+            text-transform: uppercase;
+        }
+
+        .words {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .word-tag {
+            background: white;
+            border: 1px solid #fde68a;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .footer-tag {
+            text-align: center;
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .card { box-shadow: none; border: 1px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- כרטיסייה 1 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-user-md"></i>
+            <h2>סטודנטית לרפואה</h2>
+        </div>
+        <div class="speech-box">
+            "אני חושבת שמגיע לי לעלות לסירה כי הידע הרפואי שלי הוא <strong>אפקטיבי</strong> להצלת חיים. באי החדש לא יהיו בתי חולים, ואני היחידה שיכולה לתת מענה לכל <strong>מפגע</strong> בריאותי או פציעה. אם מישהו ירגיש <strong>סחרחורת</strong> או יזדקק ל<strong>עזרה ראשונה</strong>, אני אהיה שם."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">אפקטיבי</span>
+                <span class="word-tag">מפגע</span>
+                <span class="word-tag">סחרחורת</span>
+                <span class="word-tag">עזרה ראשונה</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 2 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-brain"></i>
+            <h2>פסיכולוגית</h2>
+        </div>
+        <div class="speech-box">
+            "בתור פסיכולוגית, אני יכולה לתרום לקהילה על ידי בניית <strong>חוסן נפשי</strong>. המעבר לאי חדש הוא משבר שעלול להוביל ל<strong>הקצנה</strong> ולהתנהגות <strong>בוטה</strong>. התפקיד שלי הוא לשמור על השפיות ולמנוע <strong>סכסוכים</strong>. ללא יציבות, לא תהיה לנו <strong>איכות חיים</strong>."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">חוסן נפשי</span>
+                <span class="word-tag">הקצנה</span>
+                <span class="word-tag">בוטה</span>
+                <span class="word-tag">סכסוכים</span>
+                <span class="word-tag">איכות חיים</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 3 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-scroll"></i>
+            <h2>איש דת חכם</h2>
+        </div>
+        <div class="speech-box">
+            "אני חושב שמגיע לי להישאר כי אני מייצג את הניסיון. למרות ה<strong>אזהרה</strong> הקשה שקיבלנו, אני מאמין שצריך לשמור על <strong>אחידות</strong> ועל רוח הקהילה. בחיים שלי <strong>הגשמתי</strong> מטרות רבות, ואני יכול להדריך את הצעירים. חכמת חיים היא ה<strong>משאב</strong> הכי חשוב שלנו."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">אזהרה</span>
+                <span class="word-tag">אחידות</span>
+                <span class="word-tag">הגשמתי</span>
+                <span class="word-tag">משאב</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 4 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <h2>מהנדס</h2>
+        </div>
+        <div class="speech-box">
+            "אני חייב לעלות לסירה כי בלי <strong>תשתיות</strong> לא נשרוד יום אחד. אני אבנה מערכות מים ומגורים בצורה <strong>אפקטיבית</strong> שתמנע כל <strong>מפגע</strong> סביבתי. אם לא תבחרו בי, הקהילה תסבול. אני המפתח ל<strong>איכות חיים</strong> פיזית וליכולת לבנות עולם חדש."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">תשתיות</span>
+                <span class="word-tag">אפקטיבי</span>
+                <span class="word-tag">מפגע</span>
+                <span class="word-tag">איכות חיים</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 5 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-calculator"></i>
+            <h2>רואה חשבון</h2>
+        </div>
+        <div class="speech-box">
+            "בתור רואה חשבון, אני יכול לתרום בניהול ה<strong>משאבים</strong> המצומצמים שלנו. באי החדש נצטרך להיות מדויקים כדי להימנע מ<strong>בזבוז</strong>. הניהול שלי יהיה <strong>אפקטיבי</strong> וימנע קריסה כלכלית. הקהילה זקוקה לסדר כדי שנוכל להתפתח ולגדול בצורה צודקת."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">משאבים</span>
+                <span class="word-tag">בזבוז</span>
+                <span class="word-tag">אפקטיבי</span>
+                <span class="word-tag">ניהול</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 6 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-person-pregnant"></i>
+            <h2>אשת רו"ח (בהריון)</h2>
+        </div>
+        <div class="speech-box">
+            "אני מבקשת לעלות לסירה כי אני נושאת את העתיד. התינוק שלי הוא הסמל לכך ש<strong>הגשמנו</strong> את המטרה להמשיך את האנושות. אני מייצגת תקווה ו<strong>חוסן נפשי</strong> מול הייאוש. הבחירה בי היא בחירה בחיים ובהמשכיות של כולנו. אנחנו זקוקים לדור הבא."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">הגשמנו</span>
+                <span class="word-tag">חוסן נפשי</span>
+                <span class="word-tag">המשכיות</span>
+                <span class="word-tag">עתיד</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 7 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-gavel"></i>
+            <h2>עורך דין</h2>
+        </div>
+        <div class="speech-box">
+            "הבחירה בי היא הכי הגיונית כי קהילה צריכה חוק וסדר. התפקיד שלי הוא למנוע <strong>סכסוכים</strong> וליישם <strong>תקנות</strong> שיגנו על כולם. בלי חוקים ברורים, נגיע למצב של אלימות ודיבור <strong>בוטה</strong>. אני אבטיח שהמושבה תתנהל בצורה הוגנת ודמוקרטית."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">סכסוכים</span>
+                <span class="word-tag">תקנות</span>
+                <span class="word-tag">בוטה</span>
+                <span class="word-tag">הוגן</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 8 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-podium"></i>
+            <h2>פוליטיקאי</h2>
+        </div>
+        <div class="speech-box">
+            "אני חושב שמגיע לי להישאר כי קהילה במצוקה צריכה מנהיגות. יש לי את היכולת לאחד את כולם ולשמור על <strong>אחידות</strong>. אני אקח אחריות על הניהול השוטף מול כל ה<strong>אזהרות</strong> שנקבל. מנהיגות חזקה היא זו שתהפוך את השהות באי לסיפור הצלחה."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">אחידות</span>
+                <span class="word-tag">אזהרות</span>
+                <span class="word-tag">מנהיגות</span>
+                <span class="word-tag">אחריות</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+    <!-- כרטיסייה 9 -->
+    <div class="card">
+        <div class="header">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h2>שוטר</h2>
+        </div>
+        <div class="speech-box">
+            "אני חייב לעלות לסירה כדי לשמור על הביטחון שלכם. התפקיד שלי הוא לאכוף את ה<strong>תקנות</strong> ולמנוע כל התנהגות <strong>בוטה</strong> שתסכן את הכלל. אני אהיה המחסום בפני כל <strong>מפגע</strong>. ביטחון אישי הוא הבסיס לכל <strong>איכות חיים</strong>, ובלעדי – החזק ינצח."
+        </div>
+        <div class="bank">
+            <h4>בנק מילים לשימוש:</h4>
+            <div class="words">
+                <span class="word-tag">תקנות</span>
+                <span class="word-tag">בוטה</span>
+                <span class="word-tag">מפגע</span>
+                <span class="word-tag">איכות חיים</span>
+            </div>
+        </div>
+        <div class="footer-tag">תוכנית דוקאטי - פסג"ה סכנין</div>
+    </div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
